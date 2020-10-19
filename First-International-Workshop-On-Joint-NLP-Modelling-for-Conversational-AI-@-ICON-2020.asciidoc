@@ -1,6 +1,6 @@
 
 == Event Details
-[width="80%",cols="10, 30",options="header",grid=cols]
+[width="80%",options="header",grid=cols]
 |=========================================================
 |Date|Event
 |23-Oct-20 |Call for workshop paper
