@@ -38,6 +38,7 @@ The submission could detail about any of the following modelling techniques, but
 - Semi-Supervised Learning
 - Incremental Learning Techniques
 - Hybrid Modelling Techniques
+
 The submission does not restrict the joint modelling to only fusion based technique. It could be any architecture which shows benefit of using multiple (two or more) NLP tasks simultaneously as compared to just using the tasks independently.
 
 **Dataset:**
