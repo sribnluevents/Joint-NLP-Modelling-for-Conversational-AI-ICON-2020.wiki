@@ -17,17 +17,18 @@ Virtual Assistants/Dialog Systems are also capable of learning by itself from va
 
 Submission:
 Participants are encouraged to submit any new work in any of the NLP areas where different tasks can be combined. The submission is not limited to the following topics, but rather it just hints about the broad scope of NLP activities which can be considered in the work. 
-* Intent Determination 
-* Named Entity Recognition
-* Domain Classification
-* Triplet Extraction
-* Named Entity Disambiguation
-* Dynamic Knowledge Graph construction and merging
-* Dialog State Tracking and Dialog Systems
-* Named Entity Personalization
-* Natural Language Generation
-* Personalized Natural Language Text for TTS
-* Natural Language based End Point Detection 
+[options="compact"]
+- Intent Determination 
+- Named Entity Recognition
+- Domain Classification
+- Triplet Extraction
+- Named Entity Disambiguation
+- Dynamic Knowledge Graph construction and merging
+- Dialog State Tracking and Dialog Systems
+- Named Entity Personalization
+- Natural Language Generation
+- Personalized Natural Language Text for TTS
+- Natural Language based End Point Detection 
 
 
 The submission could detail about any of the following modelling techniques, but it is no way it is limiting the scope of submission.
