@@ -47,12 +47,15 @@ The submission could detail about any of the following modelling techniques, but
 The submission does not restrict the joint modelling to only fusion based technique. It could be any architecture which shows benefit of using multiple (two or more) NLP tasks simultaneously as compared to just using the tasks independently.
 
 **Dataset:**
+
 Participant can use any open or proprietary dataset to evaluate the proposed solution. In the submission highlight clearly about the dataset. In case a proprietary dataset is used, it is essential to share a snapshot of the dataset along with thorough description about the data set.
 
 **Challenges:**
+
 There are several challenges in NLP processing. Few of them are listed as follows, the embedding size, real-time modelling latency, accuracy, memory usage, concept drift, plasticity etc. The above list is not limiting; in the submission highlight any NLP issue or challenges that the proposed method is solving and benchmark against the other state of art solutions available.
 
 **Summary:**
+
 In the paper, please mention clearly about the following points
 [options="compact"]
 - Problem statement
@@ -71,3 +74,21 @@ The workshop will be of half a day session wherein, all the selected best papers
 |Praveen Kumar GS|Director of NLU, Samsung Research Institute-Bangalore 
 |Siddhartha Mukherjee|Engg. Leader of NLU, Samsung Research Institute-Bangalore 
 |=========================================================
+
+
+== Program Committee Members
+* Members from Samsung R&D Institute Bangalore
+** Gaurav Mathur
+** Anish Nediyachanth		
+** Bharatram Natarajan			
+** Dr. Priyadarshini Pai		
+** Dr. Sandip Bapat			
+** Dr. Jayesh Mundayadan Koroth	
+** Dr. Nitya Tiwari
+** Dr. Hardik Bhupendra Sailor
+** Dr. Shekhar Nayak
+** Dr. Mahaboob Ali Basha Shaik
+*Members from IIT-Patna
+**Dr.Asif Ekbal, 		Professor, Department of Comp Sc & Engg, IIT Patna
+**Dr.Sriparna Saha, 		Professor, Department of Comp Sc & Engg, IIT Patna
+
