@@ -1,12 +1,9 @@
-asciidoc= Introduction to AsciiDoc
-Doc Writer <doc@example.com>
-
-A preface about https://asciidoc.org[AsciiDoc].
-
-== First Section
-
-* item 1
-* item 2
-
-[source,ruby]
-puts "Hello, World!"
+== Event Details
+|=========================================================
+|Date|Event
+|23-Oct-20 |Call for workshop paper
+|20-Nov-20 |Due date for workshop paper submission
+|30-Nov-20 |Paper submission notification
+|7-Dec-20 |Camera ready submission
+|18-Dec-20 ~ 21-Dec-20|Workshop date(To be decided by ICON 2020 committee
+|=========================================================
