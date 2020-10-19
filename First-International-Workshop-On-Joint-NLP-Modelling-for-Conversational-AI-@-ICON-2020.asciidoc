@@ -91,7 +91,7 @@ The workshop will be of half a day session wherein, all the selected best papers
 ** Dr. Mahaboob Ali Basha Shaik
 
 [options="compact"]
-*Members from IIT-Patna
-**Dr.Asif Ekbal, 		Professor, Department of Comp Sc & Engg, IIT Patna
-**Dr.Sriparna Saha, 		Professor, Department of Comp Sc & Engg, IIT Patna
+* Members from IIT-Patna
+** Dr.Asif Ekbal, 		Professor, Department of Comp Sc & Engg, IIT Patna
+** Dr.Sriparna Saha, 		Professor, Department of Comp Sc & Engg, IIT Patna
 
