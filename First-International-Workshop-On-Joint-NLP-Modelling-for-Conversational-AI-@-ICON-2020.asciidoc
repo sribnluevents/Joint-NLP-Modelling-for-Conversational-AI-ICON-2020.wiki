@@ -95,3 +95,9 @@ The workshop will be of half a day session wherein, all the selected best papers
 ** Dr.Asif Ekbal, 		Professor, Department of Comp Sc & Engg, IIT Patna
 ** Dr.Sriparna Saha, 		Professor, Department of Comp Sc & Engg, IIT Patna
 
+== Important Links
+[width="80%",cols="10, 30"]
+|=========================================================
+|ICON 2020 Conference|https://www.iitp.ac.in/~ai-nlp-ml/icon2020/main_prog.html
+|Workshop Queries|sribnluevent@samsung.com
+|=========================================================
