@@ -1,3 +1,4 @@
+[.text-justify]
 == Event Details
 [width="80%",cols="10, 30",options="header"]
 |=========================================================
