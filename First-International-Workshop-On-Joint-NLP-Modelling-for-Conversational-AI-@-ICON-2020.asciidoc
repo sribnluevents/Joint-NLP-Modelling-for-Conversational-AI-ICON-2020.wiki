@@ -77,6 +77,7 @@ The workshop will be of half a day session wherein, all the selected best papers
 
 
 == Program Committee Members
+[options="compact"]
 * Members from Samsung R&D Institute Bangalore
 ** Gaurav Mathur
 ** Anish Nediyachanth		
@@ -88,6 +89,8 @@ The workshop will be of half a day session wherein, all the selected best papers
 ** Dr. Hardik Bhupendra Sailor
 ** Dr. Shekhar Nayak
 ** Dr. Mahaboob Ali Basha Shaik
+
+[options="compact"]
 *Members from IIT-Patna
 **Dr.Asif Ekbal, 		Professor, Department of Comp Sc & Engg, IIT Patna
 **Dr.Sriparna Saha, 		Professor, Department of Comp Sc & Engg, IIT Patna
