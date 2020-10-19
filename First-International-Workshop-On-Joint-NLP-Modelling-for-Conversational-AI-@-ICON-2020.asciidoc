@@ -13,13 +13,13 @@
 == Workshop Topic and Content
 
 **Motivation:**
-[.text-justify]
+
 Virtual Assistants/Dialog Systems are spanning from cloud based system to embedded devices formulating a hybrid architecture for several reasons such as privacy of the data, faster processing, offline interaction, personalization etc. There are several NLP tasks running as part of the Virtual Assistant example Domain Classification, Intent Determination, Slot Extraction, Dialog Management, Natural Language Generation, Text to Speech and Automatic Speech Recognition. Thus, in both cloud and embedded device, it is necessary to combine various NLP tasks to improve the latency and memory usage. Additionally a joint NLP model is suitable for both cloud and embedded devices processing. 
-[.text-justify]
+
 Virtual Assistants/Dialog Systems are also capable of learning by itself from various information accessible to it. For example, contextual data, personal data, queries, unhandled or failed queries etc. It is a very interesting area to explore how a joint model can incrementally learn from the data available to the Virtual Assistant. 
 
 **Submission:**
-[.text-justify]
+
 Participants are encouraged to submit any new work in any of the NLP areas where different tasks can be combined. The submission is not limited to the following topics, but rather it just hints about the broad scope of NLP activities which can be considered in the work. 
 [options="compact"]
 - Intent Determination 
