@@ -11,11 +11,11 @@
 
 == Workshop Topic and Content
 
-Motivation:
+**Motivation:**
 Virtual Assistants/Dialog Systems are spanning from cloud based system to embedded devices formulating a hybrid architecture for several reasons such as privacy of the data, faster processing, offline interaction, personalization etc. There are several NLP tasks running as part of the Virtual Assistant example Domain Classification, Intent Determination, Slot Extraction, Dialog Management, Natural Language Generation, Text to Speech and Automatic Speech Recognition. Thus, in both cloud and embedded device, it is necessary to combine various NLP tasks to improve the latency and memory usage. Additionally a joint NLP model is suitable for both cloud and embedded devices processing. 
 Virtual Assistants/Dialog Systems are also capable of learning by itself from various information accessible to it. For example, contextual data, personal data, queries, unhandled or failed queries etc. It is a very interesting area to explore how a joint model can incrementally learn from the data available to the Virtual Assistant. 
 
-Submission:
+**Submission:**
 Participants are encouraged to submit any new work in any of the NLP areas where different tasks can be combined. The submission is not limited to the following topics, but rather it just hints about the broad scope of NLP activities which can be considered in the work. 
 [options="compact"]
 - Intent Determination 
@@ -40,12 +40,13 @@ The submission could detail about any of the following modelling techniques, but
 - Hybrid Modelling Techniques
 The submission does not restrict the joint modelling to only fusion based technique. It could be any architecture which shows benefit of using multiple (two or more) NLP tasks simultaneously as compared to just using the tasks independently.
 
-Dataset:
+**Dataset:**
 Participant can use any open or proprietary dataset to evaluate the proposed solution. In the submission highlight clearly about the dataset. In case a proprietary dataset is used, it is essential to share a snapshot of the dataset along with thorough description about the data set.
-Challenges:
+
+**Challenges:**
 There are several challenges in NLP processing. Few of them are listed as follows, the embedding size, real-time modelling latency, accuracy, memory usage, concept drift, plasticity etc. The above list is not limiting; in the submission highlight any NLP issue or challenges that the proposed method is solving and benchmark against the other state of art solutions available.
 
-Summary:
+**Summary:**
 In the paper, please mention clearly about the following points
 [options="compact"]
 - Problem statement
