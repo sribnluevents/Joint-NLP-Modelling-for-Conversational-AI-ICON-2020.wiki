@@ -32,11 +32,12 @@ Participants are encouraged to submit any new work in any of the NLP areas where
 
 
 The submission could detail about any of the following modelling techniques, but it is no way it is limiting the scope of submission.
-* Supervised Learning
-* Unsupervised Learning
-* Semi-Supervised Learning
-* Incremental Learning Techniques
-* Hybrid Modelling Techniques
+[options="compact"]
+- Supervised Learning
+- Unsupervised Learning
+- Semi-Supervised Learning
+- Incremental Learning Techniques
+- Hybrid Modelling Techniques
 The submission does not restrict the joint modelling to only fusion based technique. It could be any architecture which shows benefit of using multiple (two or more) NLP tasks simultaneously as compared to just using the tasks independently.
 
 Dataset:
@@ -46,12 +47,13 @@ There are several challenges in NLP processing. Few of them are listed as follow
 
 Summary:
 In the paper, please mention clearly about the following points
-* Problem statement
-* Solution architecture
-* Modelling techniques applicable to the solution.
-* Non-functional metrics such as Latency, Memory and Accuracy.
-* Solution benchmarking against state-of-art (if any)
-* Challenges addressed by the solution
+[options="compact"]
+- Problem statement
+- Solution architecture
+- Modelling techniques applicable to the solution.
+- Non-functional metrics such as Latency, Memory and Accuracy.
+- Solution benchmarking against state-of-art (if any)
+- Challenges addressed by the solution
 The workshop will be of half a day session wherein, all the selected best papers will be allowed to present their ideas and approaches to incrementally learn on combined NLP tasks. 
 
 
