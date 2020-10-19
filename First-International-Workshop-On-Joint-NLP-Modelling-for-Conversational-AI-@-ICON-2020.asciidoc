@@ -1,8 +1,9 @@
 
 == Event Details
-[width="80%",options="header",grid=cols]
+[width="80%"]
+[grid=cols]
+[options="compact"]
 |=========================================================
-|Date|Event
 |23-Oct-20 |Call for workshop paper
 |20-Nov-20 |Due date for workshop paper submission
 |30-Nov-20 |Paper submission notification
