@@ -1,4 +1,3 @@
-
 == Event Details
 [width="80%"]
 [grid=cols]
