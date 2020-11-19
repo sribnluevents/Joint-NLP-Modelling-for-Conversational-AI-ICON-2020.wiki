@@ -5,9 +5,9 @@
 [options="compact"]
 |=========================================================
 |23-Oct-20 |Call for workshop paper
-|20-Nov-20 |Due date for workshop paper submission
-|30-Nov-20 |Paper submission notification
-|7-Dec-20 |Camera ready submission
+|5-Dec-20 |Due date for workshop paper submission
+|10-Dec-20 |Paper submission notification
+|13-Dec-20 |Camera ready submission
 |18-Dec-20 ~ 21-Dec-20|Workshop date(To be decided by ICON 2020 committee
 |=========================================================
 
