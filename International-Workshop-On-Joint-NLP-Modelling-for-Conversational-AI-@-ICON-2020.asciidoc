@@ -4,8 +4,8 @@
 [grid=cols]
 [options="compact"]
 |=========================================================
-|23-Oct-20 |Call for workshop paper | Completed
-|5-Dec-20 |Due date for workshop paper submission |Completed
+|23-Oct-20 |Call for workshop paper | Submission Closed
+|5-Dec-20 |Due date for workshop paper submission |Submission Closed
 |10-Dec-20 |Paper acceptance notification | In Progress
 |13-Dec-20 |Camera ready submission | Yet to start
 |18-Dec-20 ~ 21-Dec-20|Workshop date(To be decided by ICON 2020 committee | Will be announced shortly
