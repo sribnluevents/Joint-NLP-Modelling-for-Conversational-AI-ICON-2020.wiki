@@ -107,3 +107,7 @@ The workshop will be of half a day session wherein, all the selected best papers
 - This workshop will follow all the guidelines set by ICON 2020 conference
 - All paper submissions to the workshop should be made to ICON 2020 conference SoftConf site.
 - For any queries related to this workshop, please drop a mail to sribnluevent@samsung.com
+
+== Workshop Status
+[options="compact"]
+- Paper acceptance evaluation is in progress
