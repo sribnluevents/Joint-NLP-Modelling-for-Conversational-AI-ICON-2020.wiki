@@ -1,4 +1,9 @@
 
+== Workshop Status
+[options="compact"]
+- Paper acceptance evaluation is in progress. All accepted papers notification is sent to corresponding authors.
+
+
 == Event Details
 [width="80%"]
 [grid=cols]
@@ -7,8 +12,8 @@
 |23-Oct-20 |Call for workshop paper | Submission Closed
 |5-Dec-20 |Due date for workshop paper submission |Submission Closed
 |10-Dec-20 |Paper acceptance notification | In Progress
-|13-Dec-20 |Camera ready submission | Yet to start
-|18-Dec-20 ~ 21-Dec-20|Workshop date(To be decided by ICON 2020 committee | Will be announced shortly
+|13-Dec-20 |Camera ready submission | In Progress
+|21-Dec-20|Workshop schedule | In Progress
 |=========================================================
 
 == Workshop Topic and Content
@@ -90,10 +95,26 @@ The workshop will be of half a day session wherein, all the selected best papers
 ** Dr. Shekhar Nayak
 ** Dr. Mahaboob Ali Basha Shaik
 
+
+[options="compact"]
+* Members from Samsung Electronics, Suwon, South Korea
+** Sojeong Ha
+** Dr. Jun-Seong Kim
+
 [options="compact"]
 * Members from IIT-Patna
 ** Dr.Asif Ekbal, 		Professor, Department of Comp Sc & Engg, IIT Patna
 ** Dr.Sriparna Saha, 		Professor, Department of Comp Sc & Engg, IIT Patna
+
+
+[options="compact"]
+* Members from IIT-Palakkad
+** Dr. Mrinal kanti Das, 		Assistant Professor, CSE, IIT Palakkad
+
+
+[options="compact"]
+* Members from POSTECH, South Korea
+** Dr. Jinwoo Park,		CSE, POSTECH, Replublic of Korea
 
 == Important Links
 [width="80%",cols="10, 30"]
@@ -107,7 +128,3 @@ The workshop will be of half a day session wherein, all the selected best papers
 - This workshop will follow all the guidelines set by ICON 2020 conference
 - All paper submissions to the workshop should be made to ICON 2020 conference SoftConf site.
 - For any queries related to this workshop, please drop a mail to sribnluevent@samsung.com
-
-== Workshop Status
-[options="compact"]
-- Paper acceptance evaluation is in progress
