@@ -1,7 +1,7 @@
 
 == Workshop Status
 [options="compact"]
-- Paper acceptance evaluation is in progress. All accepted papers notification is sent to corresponding authors.
+- Authors for all submitted paper are notified about the acceptance status. Camera ready submissions are in progress.
 
 
 == Event Details
@@ -11,9 +11,9 @@
 |=========================================================
 |23-Oct-20 |Call for workshop paper | Submission Closed
 |5-Dec-20 |Due date for workshop paper submission |Submission Closed
-|10-Dec-20 |Paper acceptance notification | In Progress
+|10-Dec-20 |Paper acceptance notification | Completed
 |16-Dec-20 |Camera ready submission | In Progress
-|21-Dec-20|Workshop schedule | In Progress
+|21-Dec-20|Workshop Procedure| Yet to commence
 |=========================================================
 
 == Workshop Topic and Content
