@@ -18,7 +18,7 @@
 
 
 == Workshop Proceeding Schedule
-
+image::https://user-images.githubusercontent.com/72501526/102235593-7cc54480-3f18-11eb-875f-ed91636f38e1.png[]
 
 
 == Workshop Topic and Content
