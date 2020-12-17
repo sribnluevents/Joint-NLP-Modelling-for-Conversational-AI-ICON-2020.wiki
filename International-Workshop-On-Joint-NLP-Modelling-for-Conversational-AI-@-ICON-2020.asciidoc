@@ -1,4 +1,5 @@
-Image:https://user-images.githubusercontent.com/72501526/102487940-52e35d80-4091-11eb-8416-3348e7344689.png[]
+
+image::https://user-images.githubusercontent.com/72501526/102487940-52e35d80-4091-11eb-8416-3348e7344689.png[]
 
 == Workshop Status
 [options="compact"]
