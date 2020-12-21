@@ -3,8 +3,9 @@ image::https://user-images.githubusercontent.com/72501526/102487940-52e35d80-409
 
 == Workshop Status
 [options="compact"]
-- Authors for all submitted paper are notified about the acceptance status. Camera ready submissions are in progress.
-
+- Workshop conference link
+ https://us02web.zoom.us/j/84100141291?pwd=UWRYMkUranVjbWN0ak80d1B5SVRMQT09[ https://us02web.zoom.us/j/84100141291?pwd=UWRYMkUranVjbWN0ak80d1B5SVRMQT09]
+Meeting ID: 841 0014 1291, Passcode: 232732
 
 == Event Details
 [width="80%"]
@@ -15,7 +16,7 @@ image::https://user-images.githubusercontent.com/72501526/102487940-52e35d80-409
 |5-Dec-20 |Due date for workshop paper submission |Submission Closed
 |10-Dec-20 |Paper acceptance notification | Completed
 |16-Dec-20 |Camera ready submission | Closed
-|21-Dec-20|Workshop | Yet to commence
+|21-Dec-20|Workshop | In Progress
 |=========================================================
 
 
